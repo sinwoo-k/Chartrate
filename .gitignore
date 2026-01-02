@@ -1,0 +1,22 @@
+# ---- secrets ----
+.env
+
+# ---- python ----
+__pycache__/
+*.pyc
+.venv/
+
+# ---- jupyter ----
+.ipynb_checkpoints/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- data (대용량/원본은 제외) ----
+data/raw/
+data/processed/*.parquet
+data/processed/*.pkl
+
+# (선택) 결과물/리포트가 크면 제외
+reports/
